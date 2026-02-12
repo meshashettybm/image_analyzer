@@ -1,0 +1,5 @@
+streamlit
+python-dotenv
+requests
+Pillow
+openai==0.28.0
